@@ -131,5 +131,15 @@ function frame(now){
 }
 addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(resize,150)});
 V.go=go;V.fadeMusic=fadeMusic;V.level=level;
-resize();
-Scenery.load().then(()=>document.fonts.ready).then(()=>{enter(0);requestAnimationFrame(frame)});
+const gate=$('#gate'),gateForm=$('#gate-form'),gatePassword=$('#gate-password'),gateError=$('#gate-error');
+gateForm.addEventListener('submit',event=>{
+ event.preventDefault();
+ if(gatePassword.value!=='2027'){
+  gateError.textContent='That passcode is not correct. Please try again.';
+  gatePassword.select();
+  return;
+ }
+ gate.hidden=true;
+ resize();
+ Scenery.load().then(()=>document.fonts.ready).then(()=>{enter(0);requestAnimationFrame(frame)});
+});

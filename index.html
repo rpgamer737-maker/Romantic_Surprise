@@ -2,6 +2,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex"><title>For Samruddhi ♡</title>
 <link rel="stylesheet" href="style.css"></head><body>
+<section id="gate" aria-labelledby="gate-title">
+  <div class="gate-card">
+    <h1 id="gate-title">A little surprise awaits</h1>
+    <p>Enter the passcode to continue.</p>
+    <form id="gate-form">
+      <label for="gate-password">Passcode</label>
+      <input id="gate-password" type="password" inputmode="numeric" maxlength="4" autocomplete="off" aria-describedby="gate-error" required>
+      <button type="submit">UNLOCK ✨</button>
+      <p id="gate-error" role="alert"></p>
+    </form>
+  </div>
+</section>
 <canvas id="bg" aria-hidden="true"></canvas>
 <canvas id="fx" aria-hidden="true"></canvas>
 <canvas id="rose" aria-hidden="true"></canvas>
