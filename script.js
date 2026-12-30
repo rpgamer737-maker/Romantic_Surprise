@@ -134,7 +134,7 @@ V.go=go;V.fadeMusic=fadeMusic;V.level=level;
 const gate=$('#gate'),gateForm=$('#gate-form'),gatePassword=$('#gate-password'),gateError=$('#gate-error');
 gateForm.addEventListener('submit',event=>{
  event.preventDefault();
- if(gatePassword.value!=='2027'){
+ if(gatePassword.value!=='2402'){
   gateError.textContent='That passcode is not correct. Please try again.';
   gatePassword.select();
   return;
